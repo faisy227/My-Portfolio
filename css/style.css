@@ -85,7 +85,7 @@ img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover
+  object-fit: contain;
 }
 
 .wrap {
@@ -366,7 +366,7 @@ img {
   position: relative;
   overflow: hidden;
   aspect-ratio: 1.5;
-  background: var(--sand);
+  /* border: 1px solid var(--plum); */
   display: grid;
   place-items: center
 }
@@ -402,13 +402,7 @@ img {
   text-transform: uppercase
 }
 
-.project:nth-child(3n+2) .visual {
-  background: #d9b8bc
-}
 
-.project:nth-child(3n+3) .visual {
-  background: #c8d0bd
-}
 
 .project-info {
   display: grid;
