@@ -354,7 +354,7 @@ img {
 }
 
 .project:nth-child(4n+1) {
-  grid-column: span 7
+  grid-column: span 7;
 }
 
 .project:nth-child(4n+2) {
@@ -765,11 +765,11 @@ img {
     min-width: 0
   }
 
-  .hero-art .phone .visual img {
+  /* .hero-art .phone .visual img {
     object-fit: contain;
     object-position: top;
     background: #e5e9dc
-  }
+  } */
 
   .hero-art .phone .fallback {
     width: 100%;
